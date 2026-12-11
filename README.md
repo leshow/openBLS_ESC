@@ -1,19 +1,23 @@
-# openBLS_ESC -- a tiny and lightweight 4in1 BLHeli_S ESC -- 2S edition
+# openBLS_ESC -- a small 4in1 BLHeli_S ESC -- 2-3S, 12A edition
 
 Forked from [fishpepper's tinyPEPPER2](http://fishpepper.de/projects/tinyPEPPER2) and updated to build with a current version of KiCad.
 
-![openBLS_ESC render](doc/openBLS_ESC_render.png)
+![Top-side KiCad render of the 2-3S ESC with six motor phase pads along each of the top and bottom edges](doc/openBLS_ESC_render.png)
 
-The outer dimensions are 20x20mm with a 16mm hole-to-hole spacing.
-Of course it also runs BLHELI_S.
+This branch reworks the original 1-2S, 4.8A board for higher current.
+Each channel uses an FD6288Q gate driver and three SIZ340DT dual N-channel
+half bridges with bootstrap high side drive.
+
+The outer dimensions are 29.5x29.5mm with a 25.5mm hole-to-hole spacing.
+Of course it also runs BLHeli_S / Bluejay.
 
 Key features:
 
-- 16x16mm hole-to-hole spacing
-- 1.4g (!)
-- BLHeli_S with DSHOT300
-- 1S or 2S operation
-- 4.8 A continous current
+- 25.5x25.5mm hole-to-hole spacing
+- BLHeli_S / Bluejay with DSHOT300
+- 2S or 3S operation (the gate driver needs at least 5V, so 1S does not work)
+- designed for 12A per motor (not yet tested)
+- motor pads grouped per ESC on the top and bottom edges, RC inputs on the left edge, battery pads on the right edge
 
 This work is published under the CERN open hardware license v1.2.
 Feel free to use the design - but make sure to give proper credit
@@ -23,6 +27,11 @@ See LICENSE.txt for details!
 THIS COMES WITH NO WARRANTY! BUILD, FLY, AND USE AT YOUR OWN RISK!
 
 ## Build your own
+
+For the current six-layer 2-3S board, use the [fabrication ZIP](production/openBLS_ESC.zip).
+For assembly, use the [BOM](production/bom.csv) and [placement file](production/positions.csv) from the same export.
+
+The [archived fabrication files](gerbers-1s-2s-20x20/) are for the earlier four-layer, 20x20 mm board that supports 1S or 2S.
 
 Make sure to init the git submodule for the libraries in the
 kicad_misc directory by calling git submodule init && git submodule update.

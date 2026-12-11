@@ -200,7 +200,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "custom:AP131-30"
+		(symbol "custom:AP7375-30W5-7"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -216,7 +216,7 @@
 					)
 				)
 			)
-			(property "Value" "AP131-30"
+			(property "Value" "AP7375-30W5-7"
 				(at 0 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -238,7 +238,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.diodes.com/_files/datasheets/AP131.pdf"
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP7375.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -249,7 +249,7 @@
 					)
 				)
 			)
-			(property "Description" "300mA low dropout linear regulator, shutdown pin, 3.0V fixed positive output, SOT-23-5"
+			(property "Description" "300mA wide-Vin (3-45V) LDO, EN pin, 3.0V fixed positive output, SOT-25 (W5) -- drop-in replacement for AP131-30 (which was only rated to 6V input, insufficient for 2S)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -260,7 +260,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "linear regulator ldo fixed positive"
+			(property "ki_keywords" "linear regulator ldo fixed positive wide vin"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -282,7 +282,7 @@
 					)
 				)
 			)
-			(symbol "AP131-30_0_1"
+			(symbol "AP7375-30W5-7_0_1"
 				(rectangle
 					(start -5.08 4.445)
 					(end 5.08 -5.08)
@@ -295,7 +295,7 @@
 					)
 				)
 			)
-			(symbol "AP131-30_1_1"
+			(symbol "AP7375-30W5-7_1_1"
 				(pin power_in line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -350,10 +350,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin no_connect line
 					(at 7.62 0 180)
 					(length 2.54)
-					(name "BP"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1040,12 +1040,6 @@
 		(uuid "3b2cb845-916c-4691-a60d-3dcd9ca9c157")
 	)
 	(junction
-		(at 78.105 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e14fa08-b0ce-45ac-b204-bb0df8dee90d")
-	)
-	(junction
 		(at 113.03 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1140,16 +1134,6 @@
 			(type default)
 		)
 		(uuid "08f30fd1-4af9-4407-9bd3-ed25a627286a")
-	)
-	(wire
-		(pts
-			(xy 64.77 46.99) (xy 78.105 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "097dabb6-fa6e-4592-99e6-4708475b7f08")
 	)
 	(wire
 		(pts
@@ -1553,16 +1537,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.105 54.61) (xy 78.105 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e262eb5a-41b8-4a6f-a73e-c391565af8d0")
-	)
-	(wire
-		(pts
 			(xy 36.195 45.72) (xy 36.195 44.45)
 		)
 		(stroke
@@ -1661,6 +1635,26 @@
 		)
 		(uuid "92fd5112-7081-4a15-82e5-e51d10678168")
 	)
+	(label "RC_IN_2"
+		(at 50.8 97.79 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "a68e9223-dec7-4460-9166-5527b9ecbd82")
+	)
+	(label "RC_IN_3"
+		(at 50.8 105.41 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "c28c6a5c-3466-4019-be52-62d615a7f145")
+	)
 	(label "RC_IN_0"
 		(at 50.8 85.09 0)
 		(effects
@@ -1677,9 +1671,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000057f7ae6b")
 		(property "Reference" "TP1"
@@ -1703,7 +1697,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
+		(property "Footprint" "custom:TP_BATT_PAD_D1.5"
 			(at 40.64 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1752,9 +1746,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000057f7ae9e")
 		(property "Reference" "TP2"
@@ -1778,7 +1772,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
+		(property "Footprint" "custom:TP_BATT_PAD_D1.5"
 			(at 40.64 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1827,9 +1821,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000057f7aee5")
 		(property "Reference" "TP3"
@@ -1853,7 +1847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:tp_SMD_0.6x1.2"
+		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
 			(at 40.64 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1902,9 +1896,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000057f7aef4")
 		(property "Reference" "TP4"
@@ -1928,7 +1922,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:tp_SMD_0.6x1.2"
+		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
 			(at 40.64 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1977,9 +1971,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000057f7af0c")
 		(property "Reference" "TP5"
@@ -2003,7 +1997,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:tp_SMD_0.6x1.2"
+		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
 			(at 40.64 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2052,9 +2046,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000057f7af1b")
 		(property "Reference" "TP6"
@@ -2078,7 +2072,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:tp_SMD_0.6x1.2"
+		(property "Footprint" "custom:TP_POWER_PAD_DOUBLESIDED"
 			(at 40.64 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2142,7 +2136,7 @@
 				)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "10u 25V"
 			(at 71.12 53.2638 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2160,6 +2154,17 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "LCSC Part" "C96446"
+			(at 71.12 53.2638 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -2204,9 +2209,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058465f4c")
 		(property "Reference" "H1"
@@ -2275,9 +2280,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058466048")
 		(property "Reference" "H2"
@@ -2346,9 +2351,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058466181")
 		(property "Reference" "H3"
@@ -2419,9 +2424,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058466291")
 		(property "Reference" "H4"
@@ -2487,7 +2492,7 @@
 		)
 	)
 	(symbol
-		(lib_id "custom:AP131-30")
+		(lib_id "custom:AP7375-30W5-7")
 		(at 57.15 46.99 0)
 		(unit 1)
 		(body_style 1)
@@ -2507,7 +2512,7 @@
 				)
 			)
 		)
-		(property "Value" "AP131-30"
+		(property "Value" "AP7375-33W5-7"
 			(at 57.15 39.9796 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2519,6 +2524,17 @@
 		)
 		(property "Footprint" "custom:SOT-23-5"
 			(at 57.15 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5588118"
+			(at 57.15 39.9796 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2583,7 +2599,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058af4b96")
-		(property "Reference" "C4"
+		(property "Reference" "C3"
 			(at 86.741 49.6316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2594,7 +2610,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "4.7u"
 			(at 86.741 51.943 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2607,6 +2623,17 @@
 		)
 		(property "Footprint" "custom:C_0402_CUSTOM"
 			(at 84.7852 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C23733"
+			(at 86.741 51.943 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2645,7 +2672,7 @@
 		(instances
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
-					(reference "C4")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -2673,7 +2700,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 25V"
 			(at 39.116 50.673 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2686,6 +2713,17 @@
 		)
 		(property "Footprint" "custom:C_0402_CUSTOM"
 			(at 37.1602 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C307331"
+			(at 39.116 50.673 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2731,85 +2769,6 @@
 		)
 	)
 	(symbol
-		(lib_id "custom:C")
-		(at 78.105 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000058af6e2a")
-		(property "Reference" "C3"
-			(at 81.026 49.6316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n"
-			(at 81.026 51.943 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "custom:C_0402_CUSTOM"
-			(at 79.0702 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.105 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 78.105 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "924c70e7-20a1-455a-ac0e-ffbb190d4124")
-		)
-		(pin "2"
-			(uuid "42800058-22ab-4253-8060-426cc55805ab")
-		)
-		(instances
-			(project "openBLS_ESC"
-				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "custom:PWR_FLAG")
 		(at 30.48 58.42 0)
 		(unit 1)
@@ -2821,7 +2780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "779f163f-c25e-4621-93ce-3388a58079cb")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 30.48 56.515 0)
 			(hide yes)
 			(show_name no)
@@ -2881,7 +2840,7 @@
 		(instances
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -2899,7 +2858,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98821d69-900e-40df-a490-25be1e9d240b")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 29.21 71.755 0)
 			(hide yes)
 			(show_name no)
@@ -2959,7 +2918,7 @@
 		(instances
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
