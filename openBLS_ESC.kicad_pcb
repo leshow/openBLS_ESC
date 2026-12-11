@@ -41765,6 +41765,282 @@
 		(layer "Edge.Cuts")
 		(uuid "0da67502-d827-45bb-a54b-66173e3a2032")
 	)
+	(gr_text "2A"
+		(at 107.5 96.03 0)
+		(layer "F.SilkS")
+		(uuid "6c91a634-ff27-5a2a-b6c7-cf1b51959448")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "2A"
+		(at 107.5 96.03 0)
+		(layer "B.SilkS")
+		(uuid "1202e3db-3672-5dd0-b43d-6a9bf34d214f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "3A"
+		(at 112.5 123.97 0)
+		(layer "F.SilkS")
+		(uuid "627e3a8c-b4e7-501c-b6da-543875570c2d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "3A"
+		(at 112.5 123.97 0)
+		(layer "B.SilkS")
+		(uuid "11a36933-f3ab-52b0-acf7-e35b75ad8462")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "2B"
+		(at 104.85 96.03 0)
+		(layer "F.SilkS")
+		(uuid "e82873ed-40a6-52c3-af88-b4f64986fb9f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "2B"
+		(at 104.5 96.03 0)
+		(layer "B.SilkS")
+		(uuid "37ec96fa-244e-578a-a13d-b76da1f29328")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "2C"
+		(at 101.5 96.03 0)
+		(layer "F.SilkS")
+		(uuid "756d7eb3-7ddd-5998-954c-eeee18602970")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "2C"
+		(at 101.5 96.03 0)
+		(layer "B.SilkS")
+		(uuid "730bb6ac-888c-5841-b3fc-838d9f5c7a47")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "3C"
+		(at 118.5 123.97 0)
+		(layer "F.SilkS")
+		(uuid "c38d9830-1ae7-5ff6-ad65-e89fe2f292a2")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "3C"
+		(at 118.5 123.97 0)
+		(layer "B.SilkS")
+		(uuid "7d2dd824-0818-55ee-b800-66bc23d925d8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "3B"
+		(at 115.15 123.97 0)
+		(layer "F.SilkS")
+		(uuid "4c8cb743-d5e9-5ddb-81ae-dbcb24ca5aab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "3B"
+		(at 115.5 123.97 0)
+		(layer "B.SilkS")
+		(uuid "929ca48e-e459-55fb-a3b3-164ef5a8186b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "1A"
+		(at 112.5 96.03 0)
+		(layer "F.SilkS")
+		(uuid "1c4b0ce8-cbe4-5ce1-8a42-4b6715791598")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "1A"
+		(at 112.5 96.03 0)
+		(layer "B.SilkS")
+		(uuid "74ce3664-ed0f-5ddb-ae45-9e9106a00e05")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "4C"
+		(at 101.5 123.97 0)
+		(layer "F.SilkS")
+		(uuid "2e5e223f-1943-5667-b439-d58382d6dd66")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "4C"
+		(at 101.5 123.97 0)
+		(layer "B.SilkS")
+		(uuid "ed1ac1e5-5c2e-5f95-a23b-45249691735d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "1B"
+		(at 115.5 96.03 0)
+		(layer "F.SilkS")
+		(uuid "e41a6ae1-99a8-559b-8bb0-64a9c0edd33f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "1B"
+		(at 115.15 96.03 0)
+		(layer "B.SilkS")
+		(uuid "15d52f4e-41e1-55a2-81fa-f8ec09069583")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "4B"
+		(at 104.5 123.97 0)
+		(layer "F.SilkS")
+		(uuid "97ceb257-6b45-5254-b70d-1567cffa24a9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "4B"
+		(at 104.85 123.97 0)
+		(layer "B.SilkS")
+		(uuid "8d90449a-b512-5c17-9f05-e83461c0c688")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "1C"
+		(at 118.5 96.03 0)
+		(layer "F.SilkS")
+		(uuid "2e98e16f-e42b-50a9-a5ba-1dd9922d87e0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "1C"
+		(at 118.5 96.03 0)
+		(layer "B.SilkS")
+		(uuid "53454c32-1f14-5da8-9359-628cedf45c07")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "4A"
+		(at 107.5 123.97 0)
+		(layer "F.SilkS")
+		(uuid "cffb8c96-393c-5ca8-88d2-b65452262eeb")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "4A"
+		(at 107.5 123.97 0)
+		(layer "B.SilkS")
+		(uuid "e8452eb0-6eb3-50e4-8f71-71323d30e05f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "RC1"
 		(at 98.08 106.19 0)
 		(layer "F.SilkS")
@@ -41868,14 +42144,14 @@
 			)
 		)
 	)
-	(gr_text "rev0.1"
+	(gr_text "rev 0.2"
 		(at 117.3353 109.9839 270)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-000058af8e4d")
 		(effects
 			(font
-				(size 0.5 0.5)
-				(thickness 0.1)
+				(size 0.8 0.7)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -42056,7 +42332,7 @@
 			(justify right)
 		)
 	)
-	(gr_text "PHASE 3C"
+	(gr_text "PHASE 2C"
 		(at 97.71486 104.97144 0)
 		(layer "Eco2.User")
 		(uuid "00000000-0000-0000-0000-00005878f66c")
@@ -42176,7 +42452,7 @@
 			(justify right mirror)
 		)
 	)
-	(gr_text "PHASE 2C"
+	(gr_text "PHASE 3C"
 		(at 122.3449 114.9944 0)
 		(layer "Eco2.User")
 		(uuid "00000000-0000-0000-0000-00005878f74e")
@@ -42224,7 +42500,7 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "PHASE 2A"
+	(gr_text "PHASE 3A"
 		(at 112.00486 122.36144 90)
 		(layer "Eco2.User")
 		(uuid "00000000-0000-0000-0000-00005878fa30")
@@ -42236,7 +42512,7 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "PHASE 2B"
+	(gr_text "PHASE 3B"
 		(at 115.00486 122.36144 90)
 		(layer "Eco2.User")
 		(uuid "00000000-0000-0000-0000-00005878f752")
@@ -42248,7 +42524,7 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "PHASE 3B"
+	(gr_text "PHASE 2B"
 		(at 105.00486 97.66144 90)
 		(layer "Eco2.User")
 		(uuid "ffdd375e-420a-4965-9b16-4dff4a1bf75e")
@@ -42260,7 +42536,7 @@
 			(justify right mirror)
 		)
 	)
-	(gr_text "PHASE 3A"
+	(gr_text "PHASE 2A"
 		(at 108.00486 97.56144 90)
 		(layer "Eco2.User")
 		(uuid "00000000-0000-0000-0000-00005878fa1e")
