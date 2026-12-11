@@ -2,7 +2,7 @@
 
 Forked from [fishpepper's tinyPEPPER2](http://fishpepper.de/projects/tinyPEPPER2) and updated to build with a current version of KiCad.
 
-![openBLS_ESC render](doc/openBLS_ESC_render.png)
+![Top-side KiCad render of the 2-3S ESC with six motor phase pads along each of the top and bottom edges](doc/openBLS_ESC_render.png)
 
 This branch reworks the original 1-2S, 4.8A board for higher current.
 Each channel uses an FD6288Q gate driver and three SIZ340DT dual N-channel
