@@ -6,3 +6,5 @@ rescue-backup/
 report.txt
 ERC.*
 efmflash/venv/
+_restore_backup_*/
+.DS_*
