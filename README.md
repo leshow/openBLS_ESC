@@ -8,7 +8,7 @@ This branch reworks the original 1-2S, 4.8A board for higher current.
 Each channel uses an FD6288Q gate driver and three SIZ340DT dual N-channel
 half bridges with bootstrap high side drive.
 
-The outer dimensions are 29.5x29.5mm with a 25.5mm hole-to-hole spacing.
+The board measures 29.5 x 31.84 mm including the motor pad extensions. The mounting holes are 25.5 mm apart on both axes.
 Of course it also runs BLHeli_S / Bluejay.
 
 Key features:
@@ -37,6 +37,32 @@ Make sure to init the git submodule for the libraries in the
 kicad_misc directory by calling git submodule init && git submodule update.
 You will have to use a recent kicad version, i used the commit #efdfaeb
 when i designed this circuit board. Older versions will probably not work.
+
+## Ordering from JLCPCB
+
+| Setting | Selection |
+| --- | --- |
+| Board | FR-4, 6 layers, 1.6 mm thick, 29.5 x 31.84 mm per board |
+| Copper | 1 oz outer and 1 oz inner |
+| Mask, silkscreen and finish | Green, white and ENIG recommended |
+| Minimum via hole / diameter | 0.30 / 0.50 mm |
+| Via Covering | Epoxy-Filled & Capped |
+| Castellated Holes | Yes, all 4 edges. Leave edge plating and gold fingers off. |
+| PCB Assembly | Standard, Both Sides, Panel by JLCPCB |
+| Review | Enable Confirm Production File and Confirm Parts Placement |
+
+### PCB fabrication remarks
+
+```text
+Epoxy-fill and copper-cap all plated holes 0.35 mm and smaller, including holes in solder pads.
+```
+
+Leave **PCB assembly remarks** blank.
+
+### Before approving production
+
+- Check that panel tabs clear all 18 castellations and the four mounting holes stay open.
+- Review both sides for pin 1 on U1-U9 and FET1-FET12, and cathode orientation on D1-D12.
 
 ## Flash BLHeli_S
 
