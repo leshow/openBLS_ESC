@@ -877,7 +877,7 @@
 				)
 			)
 			(symbol "TP_1_1"
-				(pin bidirectional line
+				(pin passive line
 					(at -7.62 0 0)
 					(length 7.62)
 					(name "~"
@@ -1604,26 +1604,6 @@
 			(type default)
 		)
 		(uuid "ffb3cb9a-c5c9-49b5-bbce-88f6ebddfe6d")
-	)
-	(label "VCC"
-		(at 50.8 62.23 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "4829eaae-4a62-4a84-ac8c-22c3f4929f6e")
-	)
-	(label "GND"
-		(at 50.8 68.58 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "735efe57-f2a7-454a-a19e-13b7c2607e92")
 	)
 	(label "RC_IN_1"
 		(at 50.8 91.44 0)

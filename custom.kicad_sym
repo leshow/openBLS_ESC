@@ -2203,7 +2203,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 8.89 -12.7 90)
 				(length 7.62)
 				(name "P1.5"
@@ -2221,7 +2221,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 11.43 -12.7 90)
 				(length 7.62)
 				(name "P1.4"
@@ -2239,7 +2239,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 13.97 -12.7 90)
 				(length 7.62)
 				(name "P1.3"
@@ -2257,7 +2257,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 35.56 0 180)
 				(length 7.62)
 				(name "P1.2"
@@ -2293,7 +2293,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 35.56 5.08 180)
 				(length 7.62)
 				(name "P1.1"
@@ -2311,7 +2311,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 35.56 7.62 180)
 				(length 7.62)
 				(name "P1.0"
@@ -5797,7 +5797,7 @@
 			)
 		)
 		(symbol "TP_1_1"
-			(pin bidirectional line
+			(pin passive line
 				(at -7.62 0 0)
 				(length 7.62)
 				(name "~"
