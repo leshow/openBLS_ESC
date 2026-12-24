@@ -1645,6 +1645,7 @@
 		)
 		(uuid "f8fd67cf-d5ca-4929-8ca6-dc2ebdf40ee5")
 	)
+	(text "2S / 3S schematic study - not for production" (exclude_from_sim no) (at 30.48 22.86 0) (effects (font (size 2 2)) (justify left bottom)) (uuid "234f3249-e667-4183-bd08-71981319bc13"))
 	(symbol
 		(lib_id "custom:TP")
 		(at 40.64 62.23 180)
@@ -2116,7 +2117,7 @@
 				)
 			)
 		)
-		(property "Value" "10u 25V"
+		(property "Value" "22u 25V"
 			(at 71.12 53.2638 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2126,7 +2127,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:C_0603_CUSTOM"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 67.31 58.1152 0)
 			(hide yes)
 			(show_name no)
@@ -2137,7 +2138,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C96446"
+		(property "LCSC Part" "C45783"
 			(at 71.12 53.2638 0)
 			(hide yes)
 			(show_name no)
@@ -2590,7 +2591,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "10u 25V"
 			(at 86.741 51.943 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2601,7 +2602,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "custom:C_0402_CUSTOM"
+		(property "Footprint" "custom:C_0603_CUSTOM"
 			(at 84.7852 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2612,7 +2613,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C23733"
+		(property "LCSC Part" "C96446"
 			(at 86.741 51.943 0)
 			(hide yes)
 			(show_name no)
@@ -2670,28 +2671,28 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058af50dd")
 		(property "Reference" "C1"
-			(at 39.116 48.3616 0)
+			(at 32.995 48.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.15 1.15)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100n 25V"
-			(at 39.116 50.673 0)
+		(property "Value" "10u 25V"
+			(at 32.995 50.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.15 1.15)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "custom:C_0402_CUSTOM"
+		(property "Footprint" "custom:C_0603_CUSTOM"
 			(at 37.1602 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -2702,7 +2703,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C307331"
+		(property "LCSC Part" "C96446"
 			(at 39.116 50.673 0)
 			(hide yes)
 			(show_name no)
