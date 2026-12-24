@@ -4,10 +4,10 @@
 Start qualification at low current and work towards 12 A per channel.
 The branch name describes a longer-term goal. No continuous or burst rating has been established.
 
-**Do not order from the checked-in fabrication files.** The files in
-`production/` and the older placement drawings predate the BB21 layout.
-Regenerate the Gerbers, drill files, BOM and placements together for the
-revision you intend to build.
+For a bench prototype, use the [Gerbers, BOM and positions](production/) from
+the same commit. Older placement drawings predate the BB21 layout.
+Fit a high-ripple, low-ESR **470 uF, 35 V electrolytic** directly across
+TP1 (+) and TP2 (-) with short battery leads. Order it separately.
 
 Forked from [fishpepper's tinyPEPPER2](http://fishpepper.de/projects/tinyPEPPER2) and updated to build with a current version of KiCad.
 
@@ -78,7 +78,7 @@ Check startup and gate timing at low current. Verify the floating driver
 supplies at low 2S voltage and high duty, then measure battery overshoot
 under braking on full 3S before increasing the load.
 
-## Proposed JLCPCB settings for a future prototype
+## JLCPCB settings for a bench prototype
 
 | Setting | Selection |
 | --- | --- |
@@ -97,12 +97,16 @@ under braking on full 3S before increasing the load.
 Epoxy-fill and copper-cap all plated holes 0.35 mm and smaller, including holes in solder pads.
 ```
 
-Leave **PCB assembly remarks** blank.
+### PCB assembly remarks
+
+```text
+U2, U4, U6, U8 each use four 0.75 mm square center paste openings on 0.95 mm pitch. Please confirm any stencil changes before assembly.
+```
 
 ### Before approving production
 
 - Check that panel tabs clear all 18 castellations and the four mounting holes stay open.
 - Review both sides for pin 1 on U1-U9 and FET1-FET12, and cathode orientation on D1-D12.
 - Confirm availability of the exact U1 part and check that its two exposed-pad vias are filled and copper-capped.
-- Check U2, U4, U6 and U8 for the BB21. The inherited QFN20 uses a smaller center pad and one paste opening. Review the [land and stencil differences](doc/option-b.md) with the assembler.
+- Check the [BB21 pads and stencil](doc/option-b.md#bb21-footprint) on both sides. Confirm mask bridges between pins and four paste windows per center pad.
 - Verify that the BOM and placement exports each cover 168 fitted references and that the BOM contains 15 unique part IDs.

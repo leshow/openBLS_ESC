@@ -2,7 +2,7 @@
 
 This report isolates the U1 change relative to 50a4e18 on 20A_3s.
 The current board also includes the [bootstrap update](diodes.md).
-Do not use production outputs or a previous assembly file for this variant.
+Use the [current prototype files](../production/) together. The U1 trial alone predates the BB21 footprint update.
 
 ## Decision
 

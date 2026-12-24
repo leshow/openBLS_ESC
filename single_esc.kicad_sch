@@ -4629,7 +4629,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:QFN20"
+		(property "Footprint" "custom:SiliconLabs_QFN20_BB21"
 			(at 88.9 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4641,6 +4641,17 @@
 			)
 		)
 		(property "LCSC Part" "C80713"
+			(at 99.06 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "-90"
 			(at 99.06 82.55 0)
 			(hide yes)
 			(show_name no)

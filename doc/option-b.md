@@ -1,6 +1,6 @@
 # Option B engineering review
 
-**Hold production.** This six-layer prototype targets standard 2S and 3S packs
+**Bench prototypes only.** This six-layer prototype targets standard 2S and 3S packs
 up to 8.4 V and 12.6 V. Establish a measured limit before flying. Use 12 A per
 motor as a qualification goal. There is no verified burst duration, 20 A rating
 or hardware current limit. Motor size and KV alone cannot establish load.
@@ -130,14 +130,14 @@ maximum resistances of 14.6 or 20.7 milliohms at 10 or 4.5 V gate drive.
 
 | Instantaneous path current per channel | Whole PCB copper loss | MOSFET conduction per channel |
 | ---: | ---: | ---: |
-| 12 A | 3.39 to 3.85 W | 2.10 to 2.98 W |
-| 15 A | 5.30 to 6.01 W | 3.29 to 4.66 W |
-| 18 A | 7.63 to 8.66 W | 4.73 to 6.71 W |
-| 20 A | 9.42 to 10.69 W | 5.84 to 8.28 W |
+| 12 A | 3.39 to 3.84 W | 2.10 to 2.98 W |
+| 15 A | 5.29 to 6.01 W | 3.29 to 4.66 W |
+| 18 A | 7.62 to 8.65 W | 4.73 to 6.71 W |
+| 20 A | 9.41 to 10.68 W | 5.84 to 8.28 W |
 
 At 12 A each phase B path dissipates about 0.172 W versus 0.152 W on A
 and 0.129 W on C. Reducing grid spacing from 0.0625 to 0.05 mm changed the
-largest total by 0.6%. Ideal terminals, uniform contact injection and full
+largest total by 0.5%. Ideal terminals, uniform contact injection and full
 plated holes omit joint resistance and castellation milling. These are
 snapshots. Actual PWM, winding current, hot resistance, switching loss and
 airflow determine temperature. A thrust table's battery current can differ
@@ -146,19 +146,29 @@ from phase current. Test the exact prop and battery combination.
 ## Assembly and release checks
 
 KiCad 10.0.8 passed ERC, zone refill, DRC, parity and reopened DRC under
-unchanged rules. The 625 previous pin assignments remain. Four bypass
-capacitors add eight pins. The board has 168 placements and 15 LCSC IDs.
+unchanged rules. The BB21 footprint update preserves all 635 pin assignments
+and all 416 gate-drive traces and vias from 7ef3cdf. The BOM has 168 placements
+and 15 LCSC IDs.
 
-The [BB21 QFN20 pinout and land pattern](https://www.silabs.com/documents/public/data-sheets/efm8bb2-datasheet.pdf#page=57)
-use the same pin order as the inherited footprint. Its ordinary pads are
-0.30 x 0.70 mm versus the recommended 0.30 x 0.90 mm. The center pad is
-1.60 mm square with one paste opening. Silicon Labs specifies 1.80 mm
-with four 0.75 mm openings on 0.95 mm pitch. Review corner geometry,
-mask expansion (60 um recommended versus zero board default), paste and
-actual assembler adjustments before release. The QFN20 type is now SMD in the library
-and PCB. Its geometry is unchanged. The BB21 symbol uses power inputs for
-VDD and GND and bidirectional GPIO including UART TX. An SMD-only KiCad
-test export included all 168 expected parts, including the four BB21s.
+### BB21 footprint
+
+U2, U4, U6 and U8 use [a project copy](../kicad_misc/custom.pretty/SiliconLabs_QFN20_BB21.kicad_mod)
+of the [KiCad library team's Silicon Labs QFN20 footprint](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.8/Package_DFN_QFN.pretty/SiliconLabs_QFN-20-1EP_3x3mm_P0.5mm_EP1.8x1.8mm.kicad_mod)
+under [CC BY-SA 4.0 with the KiCad exception](https://www.kicad.org/libraries/license/).
+It keeps the upstream copper and courtyard. The mask and stencil follow
+[Silicon Labs BB2 Table 9.2 and notes](https://www.silabs.com/documents/public/data-sheets/efm8bb2-datasheet.pdf#page=57).
+
+- Side pads are 0.30 x 0.90 mm and corners are 0.30 mm square. Paste matches each perimeter pad.
+- Pad 21 is a single 1.80 mm square ground pad under each chip. Four 0.75 mm
+  square stencil openings on 0.95 mm centers cover 69.4% of it. Silicon Labs
+  recommends a 0.125 mm stencil. Confirm the assembler's actual stencil process.
+- Mask openings extend 0.06 mm past each pad, leaving a nominal 0.08 mm
+  mask strip between adjacent side pads. Check the final CAM preview.
+- The local model rotates 90 degrees about Z. The Fabrication Toolkit field
+  `FT Rotation Offset` is -90 degrees for this footprint to keep the same
+  JLCPCB placement angles. Do not apply another rotation to the CSV.
+
+### Bench qualification
 
 1. Check [UART and C2 recovery](../efmflash/README.md) on one channel.
    Confirm all four identities and clean reset behavior with motors disconnected.
@@ -170,4 +180,4 @@ test export included all 168 expected parts, including the four BB21s.
    props. Use a guarded load fixture and representative airflow to log rail
    current, U1, MOSFET, capacitor, connector and board temperatures, first
    one channel and then four. Establish continuous and timed burst limits.
-4. Regenerate production outputs only from a qualified revision.
+4. Record results against the tested revision before releasing a current rating.
