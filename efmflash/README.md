@@ -5,10 +5,20 @@ are for BB10. Do not load them onto this board.
 
 The [Bluejay S layout](https://github.com/bird-sanctuary/bluejay/blob/v0.21.0/src/Layouts/S.inc)
 matches the RC, phase comparator, neutral and active-high gate signals.
-The candidate for an instrumented first test is S_H_50_24_v0.21.0.hex from
-[Bluejay v0.21.0](https://github.com/bird-sanctuary/bluejay/releases/tag/v0.21.0).
-The bundled loader passed a simulated identify, write and verify with this image.
-The 50 timing selection, driver behavior, factory UART and motor startup need hardware tests.
+Keep the S_H_50 timing as a bench candidate until dead time is measured.
+Start with 24 kHz Bluejay v0.21.0. Select one image per controller.
+
+| Release and corresponding source | Image choices |
+| --- | --- |
+| [BLHeli_S 16.7](https://github.com/bitdump/BLHeli/tree/master/BLHeli_S%20SiLabs) | [16.7](S_H_50_REV16_7.HEX) |
+| [Bluejay v0.18.1](https://github.com/bird-sanctuary/bluejay/releases/tag/v0.18.1) | [24 kHz](S_H_50_24_v0.18.1.hex), [48 kHz](S_H_50_48_v0.18.1.hex) |
+| [Bluejay v0.21.0](https://github.com/bird-sanctuary/bluejay/releases/tag/v0.21.0) | [24 kHz](S_H_50_24_v0.21.0.hex), [48 kHz](S_H_50_48_v0.21.0.hex) |
+
+These are unmodified upstream images under [GPLv3](efm8load/LICENSE).
+The BLHeli_S file is upstream Git blob `25c06f02d07e52a7ed9876bca50fa1446989fd4d`.
+All five images passed simulated identify, write and verification with the
+bundled loader. Each has the S_H_50 and EFM8B21 markers. The factory UART,
+driver behavior and motor startup still need hardware tests.
 
 ## Connections
 
@@ -43,8 +53,7 @@ python3 -m venv venv
 
 Stop unless the tool identifies EFM8BB21F16G_QFN20. Check the target and
 source of the image before erasing the selected MCU. Set IMAGE to its full path.
-The tested release file has SHA-256
-`e763122fc72f158cd3c58026025868cc9f187ef5ce765df81553c627e95d20d6`.
+Check the downloaded files from this directory with `shasum -a 256 -c BB21.sha256`.
 
 ```sh
 ./venv/bin/python efm8load/efm8load.py -p "${PORT:?set PORT}" -w "${IMAGE:?set IMAGE}"
