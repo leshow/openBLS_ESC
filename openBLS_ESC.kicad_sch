@@ -200,12 +200,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "custom:AP7375-30W5-7"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
+		(symbol "custom:AP7375-33FDCW-7"
 			(property "Reference" "U"
 				(at -3.81 5.715 0)
 				(show_name no)
@@ -216,7 +211,7 @@
 					)
 				)
 			)
-			(property "Value" "AP7375-30W5-7"
+			(property "Value" "AP7375-33FDCW-7"
 				(at 0 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -227,7 +222,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(property "Footprint" "custom:U-DFN2020-6_SWP_UXC"
 				(at 0 8.255 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -238,7 +233,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP7375.pdf"
+			(property "Datasheet" "https://www.diodes.com/datasheet/download/AP7375.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -249,7 +244,7 @@
 					)
 				)
 			)
-			(property "Description" "300mA wide-Vin (3-45V) LDO, EN pin, 3.0V fixed positive output, SOT-25 (W5) -- drop-in replacement for AP131-30 (which was only rated to 6V input, insufficient for 2S)"
+			(property "Description" "300mA 3.3V LDO, 3-45V input, U-DFN2020-6 SWP UXC, NC and EP tied to GND per datasheet"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -271,7 +266,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "ki_fp_filters" "U-DFN2020-6_SWP_UXC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -282,7 +277,8 @@
 					)
 				)
 			)
-			(symbol "AP7375-30W5-7_0_1"
+			(embedded_fonts no)
+			(symbol "AP7375-33FDCW-7_0_1"
 				(rectangle
 					(start -5.08 4.445)
 					(end 5.08 -5.08)
@@ -295,7 +291,7 @@
 					)
 				)
 			)
-			(symbol "AP7375-30W5-7_1_1"
+			(symbol "AP7375-33FDCW-7_1_1"
 				(pin power_in line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -314,10 +310,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -7.62 90)
+				(pin input line
+					(at -7.62 0 0)
 					(length 2.54)
-					(name "GND"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -332,38 +328,56 @@
 						)
 					)
 				)
-				(pin input line
-					(at -7.62 0 0)
+				(pin power_in line
+					(at -3.81 -7.62 90)
 					(length 2.54)
-					(name "EN"
+					(name "GND"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
-				(pin no_connect line
-					(at 7.62 0 180)
+				(pin power_in line
+					(at -1.27 -7.62 90)
 					(length 2.54)
-					(name "NC"
+					(name "GND"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "4"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -7.62 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
 							)
 						)
 					)
@@ -378,7 +392,7 @@
 							)
 						)
 					)
-					(number "5"
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -386,8 +400,25 @@
 						)
 					)
 				)
+				(pin passive line
+					(at 3.81 -7.62 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
 			)
-			(embedded_fonts no)
 		)
 		(symbol "custom:C"
 			(pin_numbers
@@ -1477,14 +1508,97 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 54.61) (xy 57.15 68.58)
+			(xy 57.15 57.15) (xy 57.15 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c2ccd3b3-e797-4ff2-af30-e175dd41ad0e")
+		(uuid "9ee05fba-a29c-58fe-bf40-843dbd26f4cc")
 	)
+	(wire
+		(pts
+			(xy 53.34 57.15) (xy 55.88 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "838a440e-c562-56ea-88c0-529799786748")
+	)
+	(wire
+		(pts
+			(xy 55.88 57.15) (xy 57.15 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "468a21ad-6114-59ba-9fc4-92f48a5df992")
+	)
+	(wire
+		(pts
+			(xy 57.15 57.15) (xy 58.42 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f7a1f02-140a-525d-911e-7cfbab10530f")
+	)
+	(wire
+		(pts
+			(xy 58.42 57.15) (xy 60.96 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1432b48e-e4fe-506f-91e9-81fa1d05180b")
+	)
+	(wire
+		(pts
+			(xy 53.34 54.61) (xy 53.34 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f376a906-b05c-5597-8649-e9cd47051901")
+	)
+	(wire
+		(pts
+			(xy 55.88 54.61) (xy 55.88 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aa4542d-0f1f-5599-b237-9783a0232182")
+	)
+	(wire
+		(pts
+			(xy 58.42 54.61) (xy 58.42 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08a868cc-3b47-5263-a5c5-3bae81fee410")
+	)
+	(wire
+		(pts
+			(xy 60.96 54.61) (xy 60.96 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3843b2f-45ce-5d25-b14a-05f6174da5dd")
+	)
+	(junction (at 55.88 57.15) (diameter 0) (color 0 0 0 0) (uuid "ae2c4efb-db62-591f-ad3c-391aff9a9975"))
+	(junction (at 57.15 57.15) (diameter 0) (color 0 0 0 0) (uuid "77a4e442-7fd8-5ef7-8058-ad6aa4579bea"))
+	(junction (at 58.42 57.15) (diameter 0) (color 0 0 0 0) (uuid "766070ec-c47b-59c3-9332-a5c6863c5c78"))
 	(wire
 		(pts
 			(xy 74.93 135.89) (xy 119.38 135.89)
@@ -2473,7 +2587,7 @@
 		)
 	)
 	(symbol
-		(lib_id "custom:AP7375-30W5-7")
+		(lib_id "custom:AP7375-33FDCW-7")
 		(at 57.15 46.99 0)
 		(unit 1)
 		(body_style 1)
@@ -2493,7 +2607,7 @@
 				)
 			)
 		)
-		(property "Value" "AP7375-33W5-7"
+		(property "Value" "AP7375-33FDCW-7"
 			(at 57.15 39.9796 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2503,7 +2617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:SOT-23-5"
+		(property "Footprint" "custom:U-DFN2020-6_SWP_UXC"
 			(at 57.15 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2514,7 +2628,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5588118"
+		(property "LCSC Part" "C44209887"
 			(at 57.15 39.9796 0)
 			(hide yes)
 			(show_name no)
@@ -2525,7 +2639,19 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "MPN" "AP7375-33FDCW-7"
+			(at 57.15 39.9796 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/AP7375.pdf"
+			(hide yes)
 			(at 57.15 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2560,6 +2686,8 @@
 		(pin "5"
 			(uuid "9106ca6d-6838-45c4-82ea-1bba16d4f6d1")
 		)
+		(pin "6" (uuid "3c6df090-dbdc-5558-8282-05c808602152"))
+		(pin "7" (uuid "437c1e48-d4d6-52b1-9f57-934bba017100"))
 		(instances
 			(project "openBLS_ESC"
 				(path "/b5480a8a-eaf5-4e3b-b19a-0cc821568b0c"

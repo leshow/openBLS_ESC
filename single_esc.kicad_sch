@@ -8114,8 +8114,8 @@
 				)
 			)
 		)
-		(property "Value" "BAT54WS"
-			(at 175.34 86.09 0)
+		(property "Value" "PMEG4010BEA"
+			(at 172.8 86.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8124,7 +8124,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:D_SOD-323"
+		(property "Footprint" "custom:D_SOD-323_Nexperia"
 			(at 180.34 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8135,7 +8135,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C304155"
+		(property "LCSC Part" "C36975"
 			(at 180.34 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8146,7 +8146,18 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "MPN" "PMEG4010BEA,115"
+			(at 180.34 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010BEA.pdf"
 			(at 180.34 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8303,8 +8314,8 @@
 				)
 			)
 		)
-		(property "Value" "BAT54WS"
-			(at 175.34 152.13 0)
+		(property "Value" "PMEG4010BEA"
+			(at 172.8 152.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8313,7 +8324,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:D_SOD-323"
+		(property "Footprint" "custom:D_SOD-323_Nexperia"
 			(at 180.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8324,7 +8335,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C304155"
+		(property "LCSC Part" "C36975"
 			(at 180.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8335,7 +8346,18 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "MPN" "PMEG4010BEA,115"
+			(at 180.34 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010BEA.pdf"
 			(at 180.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9307,8 +9329,8 @@
 				)
 			)
 		)
-		(property "Value" "BAT54WS"
-			(at 175.34 117.84 0)
+		(property "Value" "PMEG4010BEA"
+			(at 172.8 117.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9317,7 +9339,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:D_SOD-323"
+		(property "Footprint" "custom:D_SOD-323_Nexperia"
 			(at 180.34 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9328,7 +9350,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C304155"
+		(property "LCSC Part" "C36975"
 			(at 180.34 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9339,7 +9361,18 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "MPN" "PMEG4010BEA,115"
+			(at 180.34 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010BEA.pdf"
 			(at 180.34 116.84 0)
 			(hide yes)
 			(show_name no)
