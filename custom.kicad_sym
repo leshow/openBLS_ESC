@@ -2003,7 +2003,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "EFM8BB10"
+	(symbol "EFM8BB21"
 		(pin_names
 			(offset 1.016)
 		)
@@ -2022,7 +2022,7 @@
 				)
 			)
 		)
-		(property "Value" "EFM8BB10"
+		(property "Value" "EFM8BB21"
 			(at 10.16 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2042,8 +2042,9 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.silabs.com/documents/public/data-sheets/efm8bb2-datasheet.pdf"
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2063,7 +2064,7 @@
 				)
 			)
 		)
-		(symbol "EFM8BB10_0_1"
+		(symbol "EFM8BB21_0_1"
 			(rectangle
 				(start -6.35 17.78)
 				(end 27.94 -5.08)
@@ -2076,8 +2077,8 @@
 				)
 			)
 		)
-		(symbol "EFM8BB10_1_1"
-			(pin input line
+		(symbol "EFM8BB21_1_1"
+			(pin bidirectional line
 				(at -13.97 12.7 0)
 				(length 7.62)
 				(name "P0.1"
@@ -2095,7 +2096,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -13.97 10.16 0)
 				(length 7.62)
 				(name "P0.0"
@@ -2113,7 +2114,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at -13.97 7.62 0)
 				(length 7.62)
 				(name "GND"
@@ -2131,7 +2132,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at -13.97 5.08 0)
 				(length 7.62)
 				(name "VDD"
@@ -2167,7 +2168,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at -13.97 0 0)
 				(length 7.62)
 				(name "P2.0/C2D"
@@ -2185,7 +2186,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 6.35 -12.7 90)
 				(length 7.62)
 				(name "P1.6"
@@ -2275,7 +2276,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at 35.56 2.54 180)
 				(length 7.62)
 				(name "GND"
@@ -2329,7 +2330,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 35.56 10.16 180)
 				(length 7.62)
 				(name "P0.7"
@@ -2347,7 +2348,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 35.56 12.7 180)
 				(length 7.62)
 				(name "P0.6"
@@ -2365,7 +2366,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 17.78 25.4 270)
 				(length 7.62)
 				(name "P0.5"
@@ -2383,7 +2384,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 15.24 25.4 270)
 				(length 7.62)
 				(name "P0.4"
@@ -2401,7 +2402,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 25.4 270)
 				(length 7.62)
 				(name "P0.3"
@@ -2419,7 +2420,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 10.16 25.4 270)
 				(length 7.62)
 				(name "P0.2"
@@ -2437,7 +2438,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at 5.08 25.4 270)
 				(length 7.62)
 				(name "GND"
