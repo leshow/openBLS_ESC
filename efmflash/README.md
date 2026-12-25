@@ -8,9 +8,9 @@ matches the RC, phase comparator, neutral and active-high gate signals.
 Keep the S_H_50 timing as a bench candidate until dead time is measured.
 Start with 24 kHz Bluejay v0.21.0. Select one image per controller.
 
-| Release and corresponding source | Image choices |
-| --- | --- |
-| [BLHeli_S 16.7](https://github.com/bitdump/BLHeli/tree/master/BLHeli_S%20SiLabs) | [16.7](S_H_50_REV16_7.HEX) |
+| Release and corresponding source                                                  | Image choices                                                    |
+| --------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| [BLHeli_S 16.7](https://github.com/bitdump/BLHeli/tree/master/BLHeli_S%20SiLabs)  | [16.7](S_H_50_REV16_7.HEX)                                       |
 | [Bluejay v0.18.1](https://github.com/bird-sanctuary/bluejay/releases/tag/v0.18.1) | [24 kHz](S_H_50_24_v0.18.1.hex), [48 kHz](S_H_50_48_v0.18.1.hex) |
 | [Bluejay v0.21.0](https://github.com/bird-sanctuary/bluejay/releases/tag/v0.21.0) | [24 kHz](S_H_50_24_v0.21.0.hex), [48 kHz](S_H_50_48_v0.21.0.hex) |
 
@@ -28,12 +28,12 @@ gate states through reset before programming. Stop if the bridge draws unexpecte
 Use a 3.3 V logic UART with common ground and separate TX and RX.
 Leave adapter power disconnected. Prevent the adapter from driving an unpowered MCU.
 
-| Channel | MCU | Adapter TX to P0.5 via 1k | Adapter RX from P0.4 | C2CK / reset | C2D |
-| --- | --- | --- | --- | --- | --- |
-| 1 | U2 | TP3 | BL_TX1 | TP7 | TP8 |
-| 2 | U4 | TP4 | BL_TX2 | TP9 | TP10 |
-| 3 | U6 | TP5 | BL_TX3 | TP11 | TP12 |
-| 4 | U8 | TP6 | BL_TX4 | TP13 | TP14 |
+| Channel | MCU | Adapter TX to P0.5 via 1k | Adapter RX from P0.4 | C2CK / reset | C2D  |
+| ------- | --- | ------------------------- | -------------------- | ------------ | ---- |
+| 1       | U2  | TP3                       | BL_TX1               | TP7          | TP8  |
+| 2       | U4  | TP4                       | BL_TX2               | TP9          | TP10 |
+| 3       | U6  | TP5                       | BL_TX3               | TP11         | TP12 |
+| 4       | U8  | TP6                       | BL_TX4               | TP13         | TP14 |
 
 With an intact factory loader a blank reset vector enters UART mode.
 For a programmed part, hold its P2.0 / C2D low through power-on or pin reset
