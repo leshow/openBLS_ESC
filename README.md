@@ -1,4 +1,4 @@
-# openBLS_ESC -- a tiny and lightweight 4in1 BLHeli_S ESC -- 2S edition
+# openBLS_ESC -- a tiny and lightweight 4in1 BLHeli_S/Bluejay ESC -- 2S edition
 
 Forked from [fishpepper's tinyPEPPER2](http://fishpepper.de/projects/tinyPEPPER2) and updated to build with a current version of KiCad.
 
